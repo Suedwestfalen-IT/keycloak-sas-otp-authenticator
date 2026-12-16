@@ -27,7 +27,7 @@ install_jar() {
   local artifact="$1" jar="$2"
   printf '<project xmlns="http://maven.apache.org/POM/4.0.0"><modelVersion>4.0.0</modelVersion><groupId>com.safenet.keycloak.agent</groupId><artifactId>%s</artifactId><version>%s</version><packaging>jar</packaging></project>\n' \
     "$artifact" "$VERSION" > "$TMP/$artifact.pom"
-  $MVN install:install-file -Dfile="$jar" -DpomFile="$TMP/$artifact.pom"
+  $MVN org.apache.maven.plugins:maven-install-plugin:3.1.4:install-file -Dfile="$jar" -DpomFile="$TMP/$artifact.pom"
 }
 
 install_jar commons "$SRC/commons.jar"
