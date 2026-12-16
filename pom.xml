@@ -20,7 +20,7 @@
         <maven.compiler.release>17</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <!-- Override via -Dkeycloak.version=X.Y.Z -->
-        <keycloak.version>26.8.1</keycloak.version>
+        <keycloak.version>26.8.3</keycloak.version>
         <!-- Thales SafeNet Agent 1.5.0 JARs, installed with thales/install.sh -->
         <safenet.version>1.5.0</safenet.version>
     </properties>
